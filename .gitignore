@@ -1,0 +1,12 @@
+*.docx
+别人的第二题/
+.vscode/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.vtk
+__pycache__/
+第二题/output/
+第二题/output_Q0/
+第二题/output_Q80/
